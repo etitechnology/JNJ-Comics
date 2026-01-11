@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JNJ Comics Home Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf2617",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211211",
+                        "vintage-paper": "#fdfaf3",
+                        "ink-dark": "#181211",
+                        "wood-brown": "#886663"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>.halftone-bg {
+    background-image: radial-gradient(#cf2617 1px, transparent 0);
+    background-size: 20px 20px;
+    opacity: 0.05
+    }
+.paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAiFhiyhbnn7lyDXMitMJzkyYG0LGszNNBOmHmrKhWJGRNW45K6XyoNDqKpDewTiwwpSiIC9qa8J5iwPJyEHLJnq7-VnmOuvxj4sMDZiosu4r54GmA34Z21sRq7PAZZDQr-tpuPULEBJuNeNJVUQMh7NhX7t8u100KVVy_XM3TXPjrZp80d58LdZ3DYeq_77XvgcxXiJ_SDDZ21NiXY9qsOyDdBWdz6rR_w1GafsHU3xwmfiLf4MRsHoP7mWK5vRWP-BfxVt2Zkvw)
+    }
+.wood-accent {
+    border-bottom: 8px solid #4a3735
+    }
+.vintage-shadow {
+    box-shadow: 4px 4px 0 0 #181211
+    }
+.comic-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 #cf2617
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-ink-dark dark:text-white paper-texture">
+<!-- Main Container -->
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 border-b-2 border-primary/20 backdrop-blur-sm">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-1 rounded-lg">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<h2 class="text-2xl font-black uppercase tracking-tighter italic">JNJ Comics</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-bold hover:text-primary transition-colors uppercase" href="#">New Arrivals</a>
+<a class="text-sm font-bold hover:text-primary transition-colors uppercase" href="#">Gaming</a>
+<a class="text-sm font-bold hover:text-primary transition-colors uppercase" href="#">Events</a>
+<a class="text-sm font-bold hover:text-primary transition-colors uppercase" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-wood-brown">search</span>
+<input class="bg-white dark:bg-ink-dark border-2 border-wood-brown/20 rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-primary focus:border-primary w-64" placeholder="Search Backlogs..." type="text"/>
+</div>
+<button class="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-lg font-bold uppercase tracking-wide vintage-shadow active:translate-y-1 active:shadow-none transition-all">
+<span class="material-symbols-outlined text-sm">shopping_cart</span>
+                        Shop on eBay
+                    </button>
+<div class="size-10 rounded-full border-2 border-primary bg-cover bg-center" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIrac8LyXOFuNxjtErpyhP42uZPC3YuLJ68KiU8u8H7a_EXs-V91rAazJbJIykIaGrEugTzKyz62042YgO84l5Uf6qw6erBx9D6I9fabS8ot5Z5m9YMRNL1zXERl0Ys9PeI3_v-LI0aoi2xedyEjlcB2ZeYoUDH13GVv0irLfUq5gHLQDqAlHUyVNcxFDRi-1H2DZF0cNv3u5AIzt25gAbTenQ7FqNSxqwsb7zaYh8Jno7I6YwtHI8ny55EYMD414VVuQ6-PqLCw");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-4 py-8">
+<div class="relative overflow-hidden rounded-xl bg-ink-dark min-h-[520px] flex items-center group">
+<div class="absolute inset-0 bg-cover bg-center opacity-60 transition-transform duration-700 group-hover:scale-105" data-alt="Cozy comic store reading nook with leather couch and bookshelves" style='background-image: linear-gradient(90deg, #181211 20%, transparent 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBFkPghaF4bFs3fLNH2mymLSA5vSW1CqgWzIsE56G7cMzIDWQ5nVW9BaqOuqwwVPa4w2Xlh3ZQQ7esHQBCXb8pKms0m2RvNtKeiHK8msfu_yuMH4yu0w1UFE-B61FUmroRHXIVSn15J9ABficj9UtRTpsiovPAYYYzH2kvcaJxsPDub3-7UP70YYIXjJFDsMVpoeXBpNid6X_8rJ5yLztLoHXxcIpaqrN-NTBUpMwkIKQ8MC0CucBE_v3CYuvfkP3lqqKYM0M51ug");'>
+</div>
+<!-- Halftone Overlay -->
+<div class="absolute inset-0 halftone-bg pointer-events-none"></div>
+<div class="relative z-10 p-8 md:p-16 max-w-2xl">
+<span class="bg-primary text-white text-xs font-black px-3 py-1 rounded uppercase tracking-[0.2em] mb-4 inline-block">Established 1994</span>
+<h1 class="text-white text-5xl md:text-7xl font-black leading-tight uppercase mb-6 italic tracking-tight">
+                            Your Local <br/><span class="text-primary">Comic Escape</span>
+</h1>
+<p class="text-white/80 text-lg md:text-xl font-medium mb-10 max-w-lg leading-relaxed">
+                            Pull up a chair in our cozy reading nook. Whether you're hunting for a Silver Age classic or the latest indie drop, you're home.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-lg font-black uppercase text-lg tracking-wider vintage-shadow hover:bg-red-700 transition-all">
+                                Visit the Shop
+                            </button>
+<button class="bg-white/10 backdrop-blur-md text-white border-2 border-white/20 px-8 py-4 rounded-lg font-black uppercase text-lg tracking-wider hover:bg-white/20 transition-all">
+                                Upcoming Events
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section Header -->
+<section class="max-w-[1200px] mx-auto px-6 pt-12">
+<div class="flex items-end justify-between border-b-4 border-ink-dark pb-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">new_releases</span>
+<h2 class="text-3xl font-black uppercase italic tracking-tighter">New This Week</h2>
+</div>
+<a class="text-primary font-bold uppercase text-sm hover:underline" href="#">View All Releases</a>
+</div>
+</section>
+<!-- Image Grid (Comics) -->
+<section class="max-w-[1200px] mx-auto px-6 py-8">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<!-- Comic Card 1 -->
+<div class="flex flex-col gap-4 comic-card transition-all p-2 bg-white dark:bg-ink-dark border-2 border-ink-dark rounded-lg">
+<div class="relative w-full aspect-[3/4] bg-cover bg-center rounded overflow-hidden border border-ink-dark/10 shadow-inner" data-alt="The Amazing Spider-Man comic book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA413Nd1vtLuDQpCbHUrYC3nfKsiY5Dx5KJh9ydjbzhmf4zjUvGDYsWzIolp3EerhdaFDkiNb40DjlcwTD_YnugoEmtkRiQewoBARE1m6aqE2KVK3xX-ZRLhNAouQY7fBY42cJK2l4qIM10rkHrARy-so8LNgabN5CZJwnICb3VXWVS9us7fBO4KPelV6VLRqFJeGH9gxM6M9sh8kKEhfXyOpnZHD14YbI29RSR_obYBN_j5l0j9h_RMcxT88KxjbJtm7f1UjUZAQ");'>
+<div class="absolute top-2 right-2 bg-yellow-400 text-ink-dark px-2 py-1 text-[10px] font-black rounded border border-ink-dark shadow-sm">
+                                $3.99
+                             </div>
+</div>
+<div class="px-1">
+<h3 class="font-black text-sm uppercase leading-tight line-clamp-2">The Amazing Spider-Man #25</h3>
+<p class="text-wood-brown text-xs font-bold mt-1 uppercase">Marvel Comics</p>
+</div>
+</div>
+<!-- Comic Card 2 -->
+<div class="flex flex-col gap-4 comic-card transition-all p-2 bg-white dark:bg-ink-dark border-2 border-ink-dark rounded-lg">
+<div class="relative w-full aspect-[3/4] bg-cover bg-center rounded overflow-hidden border border-ink-dark/10 shadow-inner" data-alt="Batman: The Dark Knight comic book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyl1dytSdR_GH6LLEfBxamqanXFG8d9NoKkkfsQ2MQRbpX7n-plFqjQ6XDezQiYX13yDpe9rgPoXEglkfROZUvxWxoI8c3ihyPjwhfgSE7Et5_xesNxYHfq4zWAqHI1zrnd2_6oIFiSjfj9UKRttYaUKhVG-9Gms22HjXVJ2mYXWRZQLGzfYS-rs_Agj2sVcaFGZ08Lcqdy-nx4zQzxfMcgp_t6AnIAIBfomq5krwys4yhMvhmdT4unOJl-hl565ou1RRqOAwBRA");'>
+<div class="absolute top-2 right-2 bg-yellow-400 text-ink-dark px-2 py-1 text-[10px] font-black rounded border border-ink-dark shadow-sm">
+                                $4.99
+                             </div>
+<div class="absolute bottom-2 left-2 bg-primary text-white px-2 py-0.5 text-[8px] font-black rounded uppercase">
+                                New Arrival
+                             </div>
+</div>
+<div class="px-1">
+<h3 class="font-black text-sm uppercase leading-tight line-clamp-2">Batman: The Dark Knight</h3>
+<p class="text-wood-brown text-xs font-bold mt-1 uppercase">DC Comics</p>
+</div>
+</div>
+<!-- Comic Card 3 -->
+<div class="flex flex-col gap-4 comic-card transition-all p-2 bg-white dark:bg-ink-dark border-2 border-ink-dark rounded-lg">
+<div class="relative w-full aspect-[3/4] bg-cover bg-center rounded overflow-hidden border border-ink-dark/10 shadow-inner" data-alt="X-Men '97 Vol 1 comic book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCO6Xt2cEkAPRWrI_Ez9_BX4MYoqBisTW-SEFf1k3zPISF2rdUpGytzlJt5GgUg5y_loq8Ho5wwyztzKWmRgrI-QShjMNH274NqDvMMmFIbLhEfi4tCdBGfDIHLXRccY--knM7inxkqhzQEYJc-GlPFBy22jzu7b_oaqh4Jpvkm0qWoJIHD2bGDRcOHXBpDig-0tN4TFZKLHfrX7ISPN-NeXmwG8v2XX6PhOOGFMP3PC4xQmroHFKUtJVzkuEdvYpDQ_U50nnu4Wg");'>
+<div class="absolute top-2 right-2 bg-yellow-400 text-ink-dark px-2 py-1 text-[10px] font-black rounded border border-ink-dark shadow-sm">
+                                $3.99
+                             </div>
+</div>
+<div class="px-1">
+<h3 class="font-black text-sm uppercase leading-tight line-clamp-2">X-Men '97 Vol. 1</h3>
+<p class="text-wood-brown text-xs font-bold mt-1 uppercase">Staff Pick</p>
+</div>
+</div>
+<!-- Comic Card 4 -->
+<div class="flex flex-col gap-4 comic-card transition-all p-2 bg-white dark:bg-ink-dark border-2 border-ink-dark rounded-lg">
+<div class="relative w-full aspect-[3/4] bg-cover bg-center rounded overflow-hidden border border-ink-dark/10 shadow-inner" data-alt="Saga Issue #60 comic book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9s1KmPMaBePEHd9_FKimsMtbOAm8rgikpxqzwkhxi2XYOUnWaJjEDLQadyY2zdZwRRGWuMW3tGb4xi2w4W2rlMsS2Mb_IDDBCIsaL3qEeqmi_qMabcRHN4KnOadE3H86Ikw-mZazFmInglnqbH4lpB-qc8kCkqQqecmSOJ_kKIEHFu3-kLCbBNewx8T5WsuwQSd1Sth507vmYXnk4IV8PdzUWlR402vEn5Z9wAcoReAF22YFsmrK3Vkfbk87Xi6Q0X-e5Gbh4kg");'>
+<div class="absolute top-2 right-2 bg-yellow-400 text-ink-dark px-2 py-1 text-[10px] font-black rounded border border-ink-dark shadow-sm">
+                                $2.99
+                             </div>
+</div>
+<div class="px-1">
+<h3 class="font-black text-sm uppercase leading-tight line-clamp-2">Saga Issue #60</h3>
+<p class="text-wood-brown text-xs font-bold mt-1 uppercase">Image Comics</p>
+</div>
+</div>
+<!-- Comic Card 5 -->
+<div class="flex flex-col gap-4 comic-card transition-all p-2 bg-white dark:bg-ink-dark border-2 border-ink-dark rounded-lg">
+<div class="relative w-full aspect-[3/4] bg-cover bg-center rounded overflow-hidden border border-ink-dark/10 shadow-inner" data-alt="Spawn #350 comic book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbPFia9SBsXJqBGYo-L_gTWLP-CGOXj8doDVxAoD-o6MiKd3Ro_6UHCrxL4yhxgKbtGac49R432WkdSQV7MfVFgtYuBz3tr5W4GfIAMaOBXUBBg7jjTv6_oTuZPOxlecIexkjc9c6jIUhC5YmnYxYAt8hmNHTxEn3h0QwDS0nRXYvdG7s7lNItV9c60xnx5D0h7pUCaH0EWJPB58wd47Dt0cx5OtdpNWhZXyGoK4OebHm3diUdG3ruaDDwkNLQGgFAkSxZy-Og_A");'>
+<div class="absolute top-2 right-2 bg-yellow-400 text-ink-dark px-2 py-1 text-[10px] font-black rounded border border-ink-dark shadow-sm">
+                                $3.99
+                             </div>
+</div>
+<div class="px-1">
+<h3 class="font-black text-sm uppercase leading-tight line-clamp-2">Spawn #350</h3>
+<p class="text-wood-brown text-xs font-bold mt-1 uppercase">Modern Age</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gaming Feature Section -->
+<section class="bg-ink-dark dark:bg-black text-white py-20 relative overflow-hidden mt-12">
+<div class="absolute inset-0 halftone-bg opacity-10"></div>
+<div class="max-w-[1200px] mx-auto px-6 relative z-10">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2 flex flex-col gap-6">
+<h1 class="text-5xl font-black uppercase italic tracking-tight">
+                                The Tabletop <br/><span class="text-primary underline decoration-4">Tavern</span>
+</h1>
+<p class="text-xl text-white/70 leading-relaxed font-medium">
+                                Step into our sanctuary for RPG veterans and newcomers alike. Join us for campaign nights, Magic: The Gathering tournaments, and more under the warm glow of our gaming basement.
+                            </p>
+<div class="flex gap-4 mt-4">
+<div class="bg-white/5 border border-white/10 p-4 rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">casino</span>
+<div>
+<p class="font-bold uppercase text-sm">Every Tuesday</p>
+<p class="text-xs text-white/50">D&amp;D One-Shots</p>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 p-4 rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">style</span>
+<div>
+<p class="font-bold uppercase text-sm">Every Friday</p>
+<p class="text-xs text-white/50">Modern MTG Tourney</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl border-2 border-primary/40 shadow-[0_0_20px_rgba(207,38,23,0.2)]" data-alt="Dungeons and Dragons miniatures on a wooden table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAXSr1okufWlP30i2uPkXMvrOLrnqv_dOG3DJkIoqZo4bta4mH6_bRN7m3UoB3saJMnEKhLDNl9Zh5wGxWf_o7RboKkhZP9bquG3ofNpx7mHLAOtcCvVhCruUPlDioDEHHFpGBrCbYjxp4oW6_k-aXCqcAgSyYaq4BpM8AzzKEDW_kQaWddOyZUvsQ_2e6lh5n8irsQqqCb_b_gTfTzkjx0Mi_8gyEOsXzQnOGKz_3cXWLd4W0pky4IEKapvPhZ7Bc3XshqSOUsvw");'></div>
+<h4 class="font-black uppercase text-sm">RPG Nights</h4>
+<p class="text-xs text-white/60">DM-led campaigns every Tuesday night.</p>
+</div>
+<div class="flex flex-col gap-4 mt-8">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl border-2 border-white/20" data-alt="Magic the Gathering trading card game players" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf1joJWTGvXdldQSn-K6do46E_vHEMQ0lzWdrHDvWYfQIc5pdrNN2JtgLs69INdUCZgaKrdLIMZFt5U7rzI47ZKuxzk5W_TlcPW74_7CrUNA3nr5_xwRGb9UxmAJl0CyJEGFBtIHOkI-oF3t7ziCWDA-0gJSHAOZnyVhDvmKiY24b1uL6VTmMvb0pnK6JTAJ38ncUJPnX0a63S9XKJZ2TWBQdUeX254jMFe28sC4rL6VP93bbzUCAO03vkwe93VvIP5NCLtQyiHg");'></div>
+<h4 class="font-black uppercase text-sm">TCG Tournaments</h4>
+<p class="text-xs text-white/60">Compete in MTG and Pokemon events.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Community Gallery -->
+<section class="max-w-[1200px] mx-auto px-6 py-20">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-black uppercase italic mb-2">From the Community</h2>
+<p class="text-wood-brown font-bold uppercase tracking-widest text-sm">Fan Art &amp; Local Events</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-white p-3 border border-ink-dark/10 shadow-lg -rotate-2 hover:rotate-0 transition-transform cursor-pointer">
+<div class="aspect-square bg-cover bg-center mb-3" data-alt="Polaroid-style photo of a kids drawing contest" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLUyWB6hCNkA2KbN3ctVIX-chtyp6lF8Z_5XwIhIybNWbTZKQFyfsh5SznjWHWX2DDS_jLuSpxN63rNRfoasz_WhWEcQcudOhMvK3AsKEvzBb3OrpT75XJvfy7U74BK7LuY-mWz1IG2XF3kkmglgsn51Pp5H_ExWrzp_26jZHZ0oRvBX5i8zV8PJpToITux8mXzCi9sFma1V_Ase8uAyVrE0TIAlzSI-uXzhciqN-Zo5-5XTbD4JHZKN4_LEEGbsONxTNxfcXqoA");'></div>
+<p class="font-bold text-xs uppercase italic text-center">Kid's Day Art Winner</p>
+</div>
+<div class="bg-white p-3 border border-ink-dark/10 shadow-lg rotate-3 hover:rotate-0 transition-transform cursor-pointer mt-4">
+<div class="aspect-square bg-cover bg-center mb-3" data-alt="Fan art of a superhero by a local artist" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyR6aG-SsQq9xBKkpSKogdmq_BEgtx3EfoSWUOdgQ-SJXy05oViVKYN8auhFwKUzeYVwBF4ql8LxERXWmHIuCiWrklxLFlnsRold9612JIxwRZGTqzMWn7yDIe2oAZaOZ8ByiuVyfNu0ZsVNRjWg3-1gMyC9MU6fSqu2ODcKMhmnEfQPeGRj-s1qTZPHtmJYpStiuSvijUbMY50Kb23bBMjK9p3eMFCzzm8vNP0eLGdgHI2nvNWdUFfPiCrkof1CRYfP8rTODzYg");'></div>
+<p class="font-bold text-xs uppercase italic text-center">Local Artist Spotlight</p>
+</div>
+<div class="bg-white p-3 border border-ink-dark/10 shadow-lg -rotate-1 hover:rotate-0 transition-transform cursor-pointer">
+<div class="aspect-square bg-cover bg-center mb-3" data-alt="Cosplay event at JNJ Comics" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOrkF2wOnB1hwCLInZ_P3PabmfgHz9jRFNI5O6tQuHhtrO_DaLz8VyhNsaX7z23BuDXikBulsJiVsIytq4iDCVbC5iLZJI6BRG9LRLmnfL-TZ_rGCuiBDp4sjRijOt_yQ2QhEtlPltep2GGp7CMYYLM-HQR3jufgGYG9JqdNzcTy9Q04QqzhGvBtIG2Lh7ChWcHYJKgdms65lQAGB-LmaYEUqDX3ShLsbM61LpllBQwdADL4iOhqbRX1H6kBRM65z66GPGPmJ8BQ");'></div>
+<p class="font-bold text-xs uppercase italic text-center">Midnight Release Party</p>
+</div>
+<div class="bg-white p-3 border border-ink-dark/10 shadow-lg rotate-2 hover:rotate-0 transition-transform cursor-pointer mt-6">
+<div class="aspect-square bg-cover bg-center mb-3" data-alt="Shelf full of rare comics and collectibles" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkFg3Vyki1-ROYerLeSnxlVp54WL436VMHo1pBkaVTu6hHEVROthUVUlKhVOURWf_Edwd1skv8ir2PhmFLD8yU8oJDLtwNJ2JxFFV0k6QnnoS4LN4YdNizTE5n5X0nqokBWGHDntURnv-2ffMH28HHGhXGXVo5TGyhWX7B35FOZfStiKPN4wdejm4y-c5UL0h7wLMlfkoct0qpqecLcA9OqvGp28Q-FIpUfjTlQ3y4EqOD1d1LLlEcYuM1xTydr59JUtUqnaG-zw");'></div>
+<p class="font-bold text-xs uppercase italic text-center">Collector's Haul</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-ink-dark text-white pt-16 pb-8 border-t-8 border-primary">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2">
+<h2 class="text-3xl font-black uppercase italic mb-6 tracking-tight">JNJ Comics &amp; Collectibles</h2>
+<p class="text-white/60 max-w-sm mb-6 font-medium">Your vintage hub for all things graphic. We buy, sell, and trade. Come for the books, stay for the community.</p>
+<div class="flex gap-4">
+<a class="bg-primary p-2 rounded hover:bg-red-700 transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="bg-primary p-2 rounded hover:bg-red-700 transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="bg-primary p-2 rounded hover:bg-red-700 transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-black uppercase mb-6 tracking-widest text-primary">Store Hours</h4>
+<ul class="text-sm font-bold flex flex-col gap-2">
+<li class="flex justify-between border-b border-white/10 pb-1"><span>Mon - Fri:</span> <span>10am - 8pm</span></li>
+<li class="flex justify-between border-b border-white/10 pb-1"><span>Saturday:</span> <span>9am - 9pm</span></li>
+<li class="flex justify-between border-b border-white/10 pb-1"><span>Sunday:</span> <span>11am - 6pm</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-black uppercase mb-6 tracking-widest text-primary">Location</h4>
+<p class="text-sm font-bold mb-4">123 Inkwell Street<br/>Comic City, CC 90210</p>
+<div class="w-full h-32 bg-white/10 rounded overflow-hidden">
+<div class="w-full h-full bg-cover bg-center opacity-50 grayscale hover:grayscale-0 transition-all cursor-crosshair" data-alt="Map showing store location" data-location="New York City" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWhxVy8ezQEsLV36C3s651ZXruiPr3WfMMeTCS7kD9bnx56XcTWAN2SYAr93CUfoY8PhYQVVyT9F79C9roEtRhI30n83iipSHRBuRrmI4PeKnrcDfSO9MSnQ7Xcgkx_I9px5eVenzY3QJ-ezcryGdo_zL0m56qywQ0IvUDxnTyYi-eWtLE3XP_thqUJWIe29o6FvzB0xIPkbc7I0N2MBSlHXvLQicNL-f4_gnlQlF92KTIFPuwRUrK6V-1ATH_5zodM3JKz2AcRQ");'></div>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-black uppercase tracking-widest text-white/40">
+<p>© 1994-2024 JNJ Comics Hub. All Rights Reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
